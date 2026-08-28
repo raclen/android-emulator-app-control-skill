@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Emulator App Control"
+  short_description: "通过 ADB、截图和 Pillow 检查或控制本地 Android 模拟器"
+  default_prompt: "使用 Android 模拟器控制流程检查连接、截图、状态确认和演练执行。"
